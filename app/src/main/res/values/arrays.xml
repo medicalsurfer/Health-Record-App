@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="gender_options">
+        <item>Male</item>
+        <item>Female</item>
+        <item>Other</item>
+    </string-array>
+
+    <string-array name="health_record_types">
+        <item>Blood Pressure</item>
+        <item>Heart Rate</item>
+        <item>Blood Sugar</item>
+        <item>Weight</item>
+        <item>Cholesterol</item>
+        <item>Other</item>
+    </string-array>
+</resources>

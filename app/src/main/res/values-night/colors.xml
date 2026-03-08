@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="slate_50">#0f172a</color>
+    <color name="white">#1e293b</color>
+    <color name="slate_100">#334155</color>
+    <color name="slate_200">#334155</color>
+    <color name="slate_400">#64748b</color>
+    <color name="slate_500">#94a3b8</color>
+    <color name="slate_600">#cbd5e1</color>
+    <color name="slate_700">#e2e8f0</color>
+    <color name="slate_800">#f8fafc</color>
+
+    <color name="teal_50">#134e4a</color>
+    <color name="teal_100">#115e59</color>
+    <color name="teal_600">#2dd4bf</color>
+
+    <color name="amber_100">#78350f</color>
+    <color name="amber_600">#fbbf24</color>
+
+    <color name="violet_100">#4c1d95</color>
+    <color name="violet_600">#a78bfa</color>
+
+    <color name="red_50">#450a0a</color>
+    <color name="red_600">#ef4444</color>
+</resources>
